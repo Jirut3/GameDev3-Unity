@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Lab-Chapter6-SceneManagement/SceneCredits.unity
     guid: 236e62cadb281984a9de972a56aaec29
+  - enabled: 1
+    path: Assets/Lab-Chapter11-Music/Sound.unity
+    guid: 30a6bf33cabe81c45b61c63f18184720
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
